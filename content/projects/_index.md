@@ -7,7 +7,7 @@ sections:
   - block: collection
     content:
       title: 'Projetos'
-      text: 'Uma seleção de projetos de desenvolvimento Backend, Machine Learning e Ciência de Dados.'
+      text: 'Projetos de Ciência de Dados, Machine Learning, IA aplicada, desenvolvimento Backend, Business Intelligence e qualidade de software.'
       filters:
         folders:
           - projects

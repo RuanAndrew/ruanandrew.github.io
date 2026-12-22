@@ -11,12 +11,18 @@ status:
   icon: '🎓'
   badge: student
 
-role: 'Desenvolvedor Backend Júnior | Cientista de Dados'
+role: 'Estudante de ADS | Ciência de Dados, Machine Learning e Backend'
 
 email: 'ruanandrew06@gmail.com'
 
 bio: |
-  Estudante de Análise e Desenvolvimento de Sistemas no IFPE, com interesse em desenvolvimento Backend utilizando Java e Spring Boot, além de Machine Learning e Ciência de Dados.
+  Estudante de Análise e Desenvolvimento de Sistemas no IFPE, com foco em
+  oportunidades de estágio nas áreas de Ciência de Dados, Machine Learning
+  e Desenvolvimento Backend.
+
+  Experiência prática em pesquisa aplicada com aprendizado por reforço,
+  desenvolvimento de APIs REST, pipelines de dados e projetos de aprendizado
+  de máquina.
 
 affiliations:
   - name: 'Instituto Federal de Pernambuco (IFPE) — Campus Paulista'

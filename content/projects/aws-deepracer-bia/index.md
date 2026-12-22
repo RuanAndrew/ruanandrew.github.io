@@ -1,21 +1,27 @@
 ---
 title: 'AWS DeepRacer como facilitador do aprendizado por reforço'
 date: 2026-04-30
-summary: 'Pesquisa desenvolvida no IFPE Campus Paulista sobre aprendizado por reforço utilizando AWS DeepRacer, com treinamento de agentes, ajuste de funções de recompensa, análise de simulações e produção de documentação técnica.'
+summary: 'Pesquisa aplicada no IFPE (Programa BIA/FACEPE) sobre aprendizado por reforço com AWS DeepRacer, com guia educacional publicado (Da Teoria à Pista) e apresentações no CONIC e na SNCT 2026.'
 tags:
   - 'Machine Learning'
   - 'Pesquisa'
 tech_stack:
+  - 'Python'
+  - 'AWS'
   - 'AWS DeepRacer'
-  - 'Aprendizado por reforço'
+  - 'Aprendizado por Reforço'
   - 'Funções de recompensa'
-  - 'Análise de dados'
+  - 'Análise de logs'
 status: 'Concluído'
 featured: true
+weight: 50
 links:
+  - type: live
+    url: 'https://labpei-ifpe-paulista.github.io/bia-deepracer/'
+    label: 'Guia online'
   - type: github
     url: 'https://github.com/labpei-ifpe-paulista/bia-deepracer'
-    label: 'Acessar o guia no GitHub'
+    label: 'Código no GitHub'
 ---
 
 ## Sobre o projeto
@@ -53,6 +59,11 @@ Organizei e interpretei dados e resultados das simulações para compreender mel
 
 Produzi e organizei materiais de apoio para apresentar os fundamentos do aprendizado por reforço, o processo de experimentação, estratégias de otimização e análise de resultados.
 
+### Apresentação e divulgação científica
+
+- Apresentação dos resultados da pesquisa no Congresso de Iniciação Científica (CONIC).
+- Apresentação do projeto na Semana Nacional de Ciência e Tecnologia (SNCT 2026), no IFPE.
+
 ## Desafios técnicos
 
 Um dos desafios desse tipo de pesquisa é traduzir um comportamento desejado em uma função de recompensa adequada. A forma como os incentivos são definidos pode influenciar significativamente a estratégia aprendida pelo agente.
@@ -63,17 +74,20 @@ Também foi importante organizar o conhecimento técnico em uma documentação q
 
 ## Materiais produzidos
 
-O conhecimento e os procedimentos explorados durante o projeto foram organizados em um guia técnico disponível no GitHub.
+O conhecimento e os procedimentos explorados durante a pesquisa foram organizados no guia educacional **Da Teoria à Pista**, já publicado online.
 
 O material aborda:
 
 - Introdução ao AWS DeepRacer e ao aprendizado por reforço.
-- Fundamentos necessários para compreender o processo de aprendizagem.
-- Otimização e estratégias de treinamento.
-- Análise de registros e resultados das simulações.
-- Desafios encontrados ao trabalhar com a plataforma.
+- Fundamentos de agentes, estados, observações, ações e recompensas.
+- Otimização e estratégias de treinamento, incluindo comparação entre PPO e SAC.
+- Análise de logs e resultados das simulações.
+- Quatro desafios práticos de treinamento, avaliação e otimização.
 
-**Repositório do projeto:** [labpei-ifpe-paulista/bia-deepracer](https://github.com/labpei-ifpe-paulista/bia-deepracer)
+**Materiais publicados:**
+
+- [Acessar o guia online — Da Teoria à Pista](https://labpei-ifpe-paulista.github.io/bia-deepracer/)
+- [Acessar o repositório no GitHub](https://github.com/labpei-ifpe-paulista/bia-deepracer)
 
 ## Aprendizados
 
